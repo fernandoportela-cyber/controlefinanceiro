@@ -1,0 +1,49 @@
+
+body {
+    font-family: 'Courier New', monospace;
+    background: #ccc;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.nota {
+    background: #fff9d6;
+    width: 380px;
+    padding: 15px;
+    border: 1px solid #999;
+}
+
+h3, p {
+    text-align: center;
+    margin: 5px 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px dashed #000;
+    margin: 10px 0;
+}
+
+input, select, button {
+    width: 100%;
+    margin-bottom: 5px;
+    padding: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+table {
+    width: 100%;
+    font-size: 13px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 4px 2px;
+    vertical-align: top;
+}
+
+.dir {
+    text-align: right;
+}
